@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Markdown Viewer
+Comment=View Markdown files
+Exec=mdviewer %F
+Icon=text-markdown
+Terminal=false
+Categories=Utility;Viewer;TextTools;GTK;
+MimeType=text/markdown;text/x-markdown;
+StartupNotify=true
+StartupWMClass=de.synthelicz.MdViewer
